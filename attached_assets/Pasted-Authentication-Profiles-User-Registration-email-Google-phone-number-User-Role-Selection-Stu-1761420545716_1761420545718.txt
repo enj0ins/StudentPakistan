@@ -1,0 +1,258 @@
+Authentication & Profiles
+
+User Registration (email, Google, phone number)
+
+User Role Selection (Student / School Admin)
+
+Profile Setup (name, photo, school, class, bio)
+
+Login / Logout
+
+Forgot Password / Reset
+
+Account Verification (via email or code)
+
+Edit Profile
+
+Delete Account
+
+Dark / Light Mode Toggle
+
+Language Switch (English/Urdu)
+
+🏫 2. School Management Module (Admin Role)
+School Dashboard
+
+Create School Profile (logo, name, city, description)
+
+Manage Teachers / Staff
+
+Create / Manage Classes & Sections
+
+Add Students to Classes (via email or code)
+
+Post Announcements (text, image, PDF, link)
+
+Pin Important Announcements
+
+Create / Edit Timetable
+
+Upload Notes & Resources
+
+Start Online Class (integrate Google Meet / Zoom)
+
+Track Attendance (manual or QR-based)
+
+Exam Schedule Management
+
+Holiday / Event Announcements
+
+Push Notifications to Students
+
+View Analytics (Active students, engagement, uploads)
+
+Moderate Content in School Feed
+
+🎓 3. Student Portal (Student Role)
+School Connectivity
+
+Join School Portal (via code or search)
+
+View School Announcements
+
+Access Class Timetable
+
+Join Online Classes
+
+Download Notes / Upload Assignments
+
+View Upcoming Exams / Events
+
+Chat with Classmates / Teachers
+
+Participate in Polls / Discussions
+
+View Attendance Summary
+
+School Channel Feed (posts from teachers/admins)
+
+🌐 4. Public Campus Feed (Social Layer)
+Student Social Network
+
+Global Feed (posts from all schools)
+
+Create Post (text, image, PDF, link)
+
+Like / Comment / Share
+
+Follow Users
+
+Hashtag System (#ExamTips, #Matric2025)
+
+Trending Topics
+
+Report / Block Users
+
+Save Post
+
+Repost / Quote Post
+
+User Mentions (@username)
+
+Polls in Posts
+
+GIF / Emoji Support
+
+Reply Threads
+
+Bookmark Threads
+
+📚 5. Notes & Resources Module
+
+Upload Notes (PDF, Image, Link, Doc)
+
+Organize by Subject
+
+Tag Notes (e.g., #Physics, #9thGrade)
+
+View Notes by Subject
+
+Download / Preview Notes
+
+Rate / Comment on Notes
+
+Search Notes (school-wide or global)
+
+Filter Notes by Subject / Author / School
+
+Share Notes
+
+Admin Verification Badge on Notes (optional)
+
+🕒 6. Timetable & Schedule System
+
+Admin Create Weekly Timetable
+
+Student View Timetable
+
+Automatic Class Reminders
+
+Join Class Link Integration
+
+Highlight Today’s Classes
+
+Sync with Google Calendar
+
+Exam Schedule Integration
+
+Holiday View
+
+Offline View (cached timetable)
+
+💬 7. Chat & Communication
+
+1:1 Chat (student ↔ student / student ↔ teacher)
+
+Group Chats for Class / School
+
+Send Text, File, Image
+
+Reply / React to Messages
+
+Voice Notes
+
+Typing Indicator
+
+Online Status
+
+Mute Notifications
+
+Message Encryption
+
+Unread Message Counter
+
+🔔 8. Notifications & Alerts
+
+Push Notifications (new announcements, replies)
+
+In-App Notifications Center
+
+Category Filters (Announcements / Messages / Mentions)
+
+Smart Notifications (priority sorting)
+
+Mark All as Read
+
+Notification Sound Toggle
+
+📈 9. Analytics & Insights (Admin-Side)
+
+Active Student Count
+
+Content Engagement (views, likes)
+
+Class Attendance Reports
+
+Resource Download Count
+
+Feedback Forms
+
+App Usage Analytics
+
+Top Performing Classes / Posts
+
+🧠 10. Smart / AI Features (Future Expansion)
+
+AI Study Assistant (summarize notes, suggest content)
+
+Exam Predictor (based on timetable & trends)
+
+AI Chatbot for Student FAQs
+
+Smart Feed Recommendations
+
+AI Plagiarism Detection for Notes
+
+Voice-to-Text Notes Upload
+
+Auto Translation Urdu ↔ English
+
+⚙️ 11. Settings & Utilities
+
+Privacy Controls (who can message me / view posts)
+
+Blocked Users List
+
+Data Export / Backup
+
+Theme Customization
+
+App Version Info
+
+Help & Support
+
+Feedback Form
+
+Bug Report
+
+Terms & Conditions / Privacy Policy
+
+🧭 12. Navigation & Layout
+
+Bottom Navigation Bar:
+
+Home Feed
+
+Notes
+
+School
+
+Messages
+
+Profile
+
+Floating Action Button (post / upload / announcement)
+
+Top Navigation Tabs (Public / School / Trending)
+
+Sidebar for Settings & Account Management

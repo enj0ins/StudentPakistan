@@ -1,0 +1,264 @@
+first step will be to analyze each & every file to first understand current working of app, motive function & aim then we can do fixing or changes
+
+basically for this mobile/web app the problem i am majorly facing is in authentication, Login/signup the system is messed up & i waant you to remake it but make it like a replacement use the same apis so the profile after logging in is made according to onboarding like school name , username & all eveyrthing must be correctly displayed & app must be tailored nicely not js crap 
+
+make nice login system & replace existing one make it much simple for now 
+
+Like user will press signup as a student then he will be moved to onboarding stuff first he will select his name, age, city, then he can select there school if admins of those school have already made page on our app or he can js go with join my school later or my school is not on list then the next part of onboarding to select the grade , then he can select matric or O-levels , then he can select his/her board
+
+list of boards from wikipedia
+
+List of education boards in Pakistan
+Article
+Talk
+Read
+Edit
+View history
+Tools
+Appearance
+ hide
+Text
+Small
+Standard
+Large
+Width
+Standard
+Wide
+Color (beta)
+Automatic
+Light
+Dark
+From Wikipedia, the free encyclopedia
+Boards of Intermediate and secondary education in Pakistan are responsible for conducting intermediate and secondary education examinations. These boards set their educational policy under the supervision of the provincial education ministry.[1] This list of education boards in Pakistan shows their year of establishment, jurisdictions (districts) and websites, arranged alphabetically.
+Government boards
+Intermediate and secondary education boards
+Islamabad
+BoardEstablishedJurisdictionsWebsiteRefs
+Federal Board of Intermediate and Secondary Education
+1975
+Islamabad Capital Territory,
+Cantonments and Garrisons Gilgit-Baltistan Pakistan International School (abroad)
+[1]
+[2][3]
+Punjab
+BoardEstablishedJurisdictionsWebsiteRefs
+Bahawalpur
+1998
+Bahawalpur District, Bahawalnagar District, Rahim Yar Khan District
+[2]
+[4]
+Dera Ghazi Khan
+1989
+Dera Ghazi Khan District, Muzaffargarh District, Layyah District, Rajanpur District
+[3]
+[5]
+Faisalabad
+1988
+Faisalabad District, Chiniot District, Jhang District, Toba Tek Singh District
+[4]
+[6]
+Gujranwala
+1976
+Gujranwala District, Gujrat District, Mandi Bahauddin District, Hafizabad District, Narowal District, Sialkot District
+[5]
+[7]
+Lahore
+1954
+Lahore District, Sheikhupura District, Nankana Sahib District, Kasur District
+[6]
+[8]
+Multan
+1968
+Multan District, Khanewal District, Vehari District, Lodhran District
+[7]
+[9][10]
+Rawalpindi
+1977
+Rawalpindi District, Jhelum District, Attock District, Chakwal District
+[8]
+[11][12]
+Sahiwal
+2012
+Sahiwal District, Okara District, Pakpattan District
+[9]
+[13][14]
+Sargodha
+1968
+Sargodha District, Khushab District, Mianwali District, Bhakkar District
+[10]
+[15][16]
+Sindh
+BoardEstablishedJurisdictionsWebsiteRefs
+Hyderabad
+1961
+Hyderabad District, Matiari District, Jamshoro District, Tando Allahyar District, Tando Muhammad Khan District, Thatta, Badin District, Sujawal District
+[11]
+[17][18]
+Karachi (Intermediate)
+1974
+Karachi Division
+[12]
+[19][20]
+Karachi (Secondary)
+1950
+[13]
+[21]
+Larkana
+1995
+Larkana Division
+[14]
+[22][23]
+Mirpur Khas
+1973
+Mirpur Khas Division, Sanghar District
+[15]
+[24]
+Sukkur
+1979
+Sukkur District, Khairpur, District Ghotki,
+[16]
+[25][26]
+Shaheed Benazirabad
+2015
+Shaheed Benazirabad District, Sanghar District, Dadu District, Naushahro Feroze District
+[17]
+Khyber Pakhtunkhwa
+BoardEstablishedJurisdictionsWebsiteRefs
+Abbottabad
+1990
+Abbottabad District, Mansehra District, Haripur District, Upper Kohistan District, Lower Kohistan District, Torghar District, Battagram District
+[18]
+[27][28]
+Bannu
+1990
+Bannu Division
+[19]
+[29]
+Dera Ismail Khan
+2006
+Dera Ismail Khan Division
+[20]
+[30]
+Kohat
+2002
+Kohat Division
+[21]
+[31]
+Malakand
+1961
+Swat District, Malakand District, Upper Dir District, Lower Dir District, Bajaur District
+[22]
+[32]
+Mardan
+1975
+Mardan District, Swabi District, Nowshera District
+[23]
+[33]
+Peshawar
+1961
+Peshawar District, Charsadda District, Upper Chitral District, Lower Chitral District, Khyber District
+[24]
+[34][35]
+Swat
+1992
+Swat District, Shangla District, Buner District
+[25]
+[36]
+Balochistan
+BoardEstablishedJurisdictionsWebsiteRef.
+Quetta
+1976
+Quetta Division, Zhob Division, Sibi Division Loralai Division, Nasirabad Division
+[26]
+[37][38]
+Khuzdar
+2020
+Kalat Division
+Turbat
+2020
+Makran Division, Rakhshan Division
+Loralai
+Proposed
+Loralai Division, Sibi Division, Nasirabad Division
+Azad Jammu and Kashmir
+BoardEstablishedJurisdictionsWebsiteRefs
+Mirpur
+1973
+Azad Jammu and Kashmir
+[27]
+[39]
+Technical education boards
+BoardEstablishedJurisdictionWebsiteRefs
+Punjab Board of Technical Education
+1963
+Punjab
+[28]
+[40]
+Sindh Board of Technical Education
+1970
+Sindh
+[29]
+[41]
+Khyber Pakhtunkhwa Board of Technical Education
+1973
+Khyber Pakhtunkhwa
+[30]
+[42]
+Other boards
+Private boards
+BoardEstablishedJurisdictionWebsiteRefs
+Aga Khan University Examination Board
+2003
+Pakistan
+[31]
+[43][44]
+Ziauddin University Examination Board
+2018
+Sindh
+[32]
+[45][46]
+Religious education boards
+BoardEstablishedWebsite
+Wifaq ul Madaris Al-Arabia
+1959
+[33]
+Tanzeem-ul-Madaris Ahl-e-Sunnat
+1960
+[34]
+Wafaq ul Madaris Al Salafiyyah
+1955
+[35]
+Rabta-ul-Madaris
+1983
+[36]
+Wifaq ul Madaris Al-Shia
+1959
+[37]
+Church education boards
+BoardEstablishedCityWebsiteRefs
+Catholic Board of Education, Pakistan
+1961
+Karachi
+[38]
+[47]
+Lahore
+[39]
+[48][49]
+Diocesan board of education, Pakistan
+1960
+Islamabad, Rawalpindi
+[40]
+[50][51]
+Presbyterian Education Board Pakistan
+Lahore, Punjab
+[41]
+
+
+
+
+after selecting his/her board they can put a profile pic or skip for now then they can select there subjects which they have scrape from internet that which are subject group for matric & olevels we must show it differently so its smooth onboarding then at last they can complete there profile and all the info will be displayed on there profile in the app nicely 
+
+
+but if school admin is logging in he will have completely different onboarding like school name proper proofs images of school matric or olevels or both which classes , co education or one gender only like each & everything about that school to make its page
+
+implement this nicely with proper backend  & all and nice ui replace the login/signup system with this & make system like username & password based login/signup only for now & a security question as optional if they forget the password
